@@ -1,0 +1,13 @@
+import FormComponent from "../components/FormComponent";
+const ContactPage = () => {
+    return (
+        <div>
+            <h1>Contact Us</h1>
+            <p>If you have any questions, feel free to reach out!</p>
+            <FormComponent />
+            
+        </div>
+    );
+}
+
+export default ContactPage;
